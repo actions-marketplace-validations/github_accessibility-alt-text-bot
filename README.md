@@ -28,6 +28,8 @@ This action flags when the alt text has not been updated from the default:
 
 Copy this workflow into any repo you want the `accessibility-alt-text-bot` to run in:
 
+The action sets up Node.js 22.12.0 automatically to meet its runtime requirements.
+
 ```yml
 name: Accessibility-alt-text-bot
 on:
@@ -54,7 +56,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Get action 'github/accessibility-alt-text-bot'
-        uses: github/accessibility-alt-text-bot@v1.7.2  # Set to latest
+        uses: github/accessibility-alt-text-bot@v1.8.1  # Set to latest
 ```
 
 ### Pin the action's version for stability
@@ -63,7 +65,7 @@ We recommend you pin the action to a specific version.
 This makes sure you stay on a stable version of this action.
 
 ```yml
-       uses: github/accessibility-alt-text-bot@v1.7.2
+       uses: github/accessibility-alt-text-bot@v1.8.1
 ```
 
 Replace the ref value with any commit hash.
@@ -80,7 +82,7 @@ If you would like to include more linting rules from the [markdownlint](https://
 ```yml
     steps:
       - name: Check alt text
-        uses: github/accessibility-alt-text-bot@v1.7.2
+        uses: github/accessibility-alt-text-bot@v1.8.1
         with:
           config: |
             no-default-alt-text: true,
